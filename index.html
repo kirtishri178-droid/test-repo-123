@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>todos</h1>
+    <div class="todo-app">
+      <div class="input-row">
+        <input type="text" id="todo-input" placeholder="What needs to be done?" autofocus>
+        <button id="add-btn">Add</button>
+      </div>
+      <div id="todo-list"></div>
+      <div class="footer">
+        <span id="item-count">0 items left</span>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="active">Active</button>
+          <button class="filter" data-filter="completed">Completed</button>
+        </div>
+        <button id="clear-completed">Clear completed</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
